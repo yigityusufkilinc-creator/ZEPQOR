@@ -301,6 +301,11 @@ button {
   background: var(--violet-a10);
 }
 
+.nav-cta-disabled {
+  opacity: 0.68;
+  cursor: not-allowed;
+}
+
 .nav-cta .icon-sm:last-child {
   width: 13px;
   height: 13px;
@@ -466,6 +471,14 @@ h3 {
   transform: translateY(-2px);
   border-color: rgba(182, 156, 255, 0.5);
   background: var(--violet-a10);
+}
+
+.download-source-note {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 4px;
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .button-ghost:hover .icon-sm {
