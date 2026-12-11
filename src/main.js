@@ -1,7 +1,5 @@
 import './style.css'
 
-const GITHUB_URL = 'https://github.com/yigityusufkilinc-creator/ZEPQOR'
-
 /* Inline SVG icon set (stroke-based, inherits currentColor) */
 const ICONS = {
   spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/>',
@@ -46,9 +44,9 @@ app.innerHTML = `
           <a href="#features">Özellikler</a>
           <a href="#v10">V10 yol haritası</a>
           <a href="#download">İndir</a>
-          <a class="nav-cta nav-cta-mobile" href="${GITHUB_URL}" target="_blank" rel="noreferrer">GitHub ${icon('external', 'icon icon-sm')}</a>
+          <span class="nav-cta nav-cta-mobile nav-cta-disabled" aria-disabled="true">GitHub yakında</span>
         </nav>
-        <a class="nav-cta" href="${GITHUB_URL}" target="_blank" rel="noreferrer">${icon('github', 'icon icon-sm')} GitHub ${icon('external', 'icon icon-sm')}</a>
+        <span class="nav-cta nav-cta-disabled" aria-disabled="true">GitHub yakında</span>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menüyü aç">
           <span></span><span></span>
         </button>
@@ -62,7 +60,7 @@ app.innerHTML = `
         <div class="hero-content">
           <div class="eyebrow hero-in" style="--d:0"><span class="pulse" aria-hidden="true"></span> YEREL VE BULUT YAPAY ZEKÂ · TEK MERKEZ</div>
           <h1 id="hero-title" class="hero-in" style="--d:1">Yapay zekâ<br /><span class="accent-serif">senin kontrolünde.</span></h1>
-          <p class="hero-copy hero-in" style="--d:2">Farklı yapay zekâ sağlayıcılarını, modellerini ve çalışma araçlarını tek bir masaüstü deneyiminde bir araya getirmeyi hedefleyen özgür ve kullanıcı odaklı bir AI çalışma alanı.</p>
+          <p class="hero-copy hero-in" style="--d:2">Farklı yapay zekâ sağlayıcılarını, modellerini ve çalışma araçlarını tek bir masaüstü deneyiminde bir araya getirmeyi hedefleyen esnek ve kullanıcı odaklı bir AI çalışma alanı.</p>
           <div class="hero-actions hero-in" style="--d:3">
             <a class="button button-primary" href="#download">İndirme durumunu gör ${icon('arrowRight', 'icon icon-sm')}</a>
             <a class="button button-ghost" href="#features">ZEPQOR'u tanı ${icon('arrowDown', 'icon icon-sm')}</a>
@@ -175,7 +173,7 @@ app.innerHTML = `
             <p>ZEPQOR V10 geliştirme aşamasında. Resmî indirme paketi hazır olduğunda bağlantılar bu sayfada yayınlanacak.</p>
             <div class="download-actions">
               <span class="button button-primary button-disabled" role="link" aria-disabled="true">${icon('windows', 'icon icon-sm')} Windows — Henüz hazır değil</span>
-              <a class="button button-ghost" href="${GITHUB_URL}" target="_blank" rel="noreferrer">Web sitesi kaynak kodu ${icon('external', 'icon icon-sm')}</a>
+              <span class="download-source-note">Kaynak kodu yakında paylaşılacak.</span>
             </div>
             <small>${icon('shield', 'icon icon-sm')} Güvenliğin için yalnızca bu sayfada duyurulan resmî indirme bağlantılarını kullan.</small>
           </div>
@@ -188,7 +186,7 @@ app.innerHTML = `
       <div class="footer-inner">
         ${brand('ZEPQOR — sayfa başına dön')}
         <span class="footer-tagline">Yapay zekâ, tek merkezde.</span>
-        <a class="footer-link" href="${GITHUB_URL}" target="_blank" rel="noreferrer">GitHub ${icon('external', 'icon icon-sm')}</a>
+        <span class="footer-link footer-link-disabled">GitHub yakında</span>
         <span class="footer-copy">© <span id="year"></span> ZEPQOR Community</span>
       </div>
     </footer>
